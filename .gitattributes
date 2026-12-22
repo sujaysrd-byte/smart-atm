@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.jpg binary
+lib/server/engine-wasm.ts linguist-generated=true -diff
